@@ -1,0 +1,65 @@
+[
+  {
+    "image_id": "89271",
+    "category": "bear",
+    "input_boxes": 1,
+    "pred_mask_shape": [
+      1,
+      1,
+      3,
+      256,
+      256
+    ],
+    "restored_mask_shape": [
+      [
+        1,
+        3,
+        524,
+        640
+      ]
+    ],
+    "seconds": 1.0868757810003444
+  },
+  {
+    "image_id": "404191",
+    "category": "oven",
+    "input_boxes": 1,
+    "pred_mask_shape": [
+      1,
+      1,
+      3,
+      256,
+      256
+    ],
+    "restored_mask_shape": [
+      [
+        1,
+        3,
+        500,
+        375
+      ]
+    ],
+    "seconds": 0.9160694160000276
+  },
+  {
+    "image_id": "431727",
+    "category": "elephant",
+    "input_boxes": 2,
+    "pred_mask_shape": [
+      1,
+      2,
+      3,
+      256,
+      256
+    ],
+    "restored_mask_shape": [
+      [
+        2,
+        3,
+        427,
+        640
+      ]
+    ],
+    "seconds": 0.947302189999391
+  }
+]

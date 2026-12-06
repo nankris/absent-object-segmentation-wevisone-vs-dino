@@ -1,0 +1,143 @@
+{
+  "hardware": "box CPU (8 vCPU, 4 threads used), no GPU",
+  "model": "IDEA-Research/grounding-dino-tiny",
+  "text_threshold": 0.25,
+  "results": {
+    "0.25": {
+      "present": {
+        "count": 100,
+        "successes": 96,
+        "rate": 0.96
+      },
+      "absent": {
+        "count": 100,
+        "successes": 68,
+        "rate": 0.68
+      },
+      "hard_absent": {
+        "count": 30,
+        "successes": 2,
+        "rate": 0.06666666666666667
+      }
+    },
+    "0.35": {
+      "present": {
+        "count": 100,
+        "successes": 90,
+        "rate": 0.9
+      },
+      "absent": {
+        "count": 100,
+        "successes": 79,
+        "rate": 0.79
+      },
+      "hard_absent": {
+        "count": 30,
+        "successes": 11,
+        "rate": 0.36666666666666664
+      }
+    },
+    "0.45": {
+      "present": {
+        "count": 100,
+        "successes": 84,
+        "rate": 0.84
+      },
+      "absent": {
+        "count": 100,
+        "successes": 86,
+        "rate": 0.86
+      },
+      "hard_absent": {
+        "count": 30,
+        "successes": 17,
+        "rate": 0.5666666666666667
+      }
+    }
+  },
+  "n_unique_images": 102,
+  "query_counts": {
+    "present": 100,
+    "absent": 100,
+    "hard_absent": 30
+  },
+  "mean_seconds_per_query": 5.477477096021666,
+  "wevisone": {
+    "model": "tencent/WeVisOne-VL-2B",
+    "max_pixels": 200704,
+    "max_new_tokens": 128,
+    "task": "referring",
+    "mean_seconds_per_query": 2.828957054673874,
+    "peak_rss_kib": 4956220,
+    "results": {
+      "present": {
+        "count": 100,
+        "successes": 87,
+        "rate": 0.87
+      },
+      "absent": {
+        "count": 100,
+        "successes": 95,
+        "rate": 0.95
+      },
+      "hard_absent": {
+        "count": 30,
+        "successes": 28,
+        "rate": 0.9333333333333333
+      }
+    }
+  },
+  "matched_dino": {
+    "0.25": {
+      "present": {
+        "count": 100,
+        "successes": 96,
+        "rate": 0.96
+      },
+      "absent": {
+        "count": 100,
+        "successes": 68,
+        "rate": 0.68
+      },
+      "hard_absent": {
+        "count": 30,
+        "successes": 2,
+        "rate": 0.06666666666666667
+      }
+    },
+    "0.35": {
+      "present": {
+        "count": 100,
+        "successes": 90,
+        "rate": 0.9
+      },
+      "absent": {
+        "count": 100,
+        "successes": 79,
+        "rate": 0.79
+      },
+      "hard_absent": {
+        "count": 30,
+        "successes": 11,
+        "rate": 0.36666666666666664
+      }
+    },
+    "0.45": {
+      "present": {
+        "count": 100,
+        "successes": 84,
+        "rate": 0.84
+      },
+      "absent": {
+        "count": 100,
+        "successes": 86,
+        "rate": 0.86
+      },
+      "hard_absent": {
+        "count": 30,
+        "successes": 17,
+        "rate": 0.5666666666666667
+      }
+    }
+  }
+}
